@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sharma jii | 3D Portfolio</title>
+    <link rel="stylesheet" href="3d.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader">
+            <div class="circle"></div>
+            <div class="circle"></div>
+            <div class="circle"></div>
+        </div>
+    </div>
+
+    <!-- 3D Background Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="#home">
+                    <span class="logo-text">Sharma<span class="highlight">Jii</span></span>
+                </a>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </div>
+                <div class="hamburger">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <ul>
+            <li><a href="#home" class="mobile-link">Home</a></li>
+            <li><a href="#about" class="mobile-link">About</a></li>
+            <li><a href="#skills" class="mobile-link">Skills</a></li>
+            <li><a href="#projects" class="mobile-link">Projects</a></li>
+            <li><a href="#experience" class="mobile-link">Experience</a></li>
+            <li><a href="#contact" class="mobile-link">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Home Section -->
+    <section id="home" class="home-section">
+        <div class="container">
+            <div class="home-content">
+                <div class="text-content">
+                    <div class="greeting">Hello, I'm</div>
+                    <h1 class="name"> vivek kumar</h1>
+                    <h2 class="job-title">Full Stack Developer</h2>
+                    <p class="bio">I create amazing web experiences with cutting-edge technology and creative solutions.</p>
+                    <div class="cta-buttons">
+                        <a href="#contact" class="cta-primary">Hire Me</a>
+                        <a href="#projects" class="cta-secondary">View My Work</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
+                        <a href="#" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" target="_blank" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-container">
+                        <div class="floating-image">
+                            <img src="WhatsApp Image 2025-05-01 at 22.46.07_30eea8c2.png" alt="Jane Doe">
+                        </div>
+                        <div class="image-particles"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll Down</span>
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <div class="arrows">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <div class="section-line"></div>
+                <p>Get to know me better</p>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="WhatsApp Image 2025-05-01 at 22.46.07_30eea8c2.png" alt="Jane Doe">
+                    <div class="floating-shape shape-1"></div>
+                    <div class="floating-shape shape-2"></div>
+                </div>
+                <div class="about-text">
+                    <h3>Who I Am</h3>
+                    <p>I'm a passionate Full Stack Developer based in San Francisco with over 2 years of experience in creating dynamic and responsive web applications. My journey in web development started when I was in college, and since then, I've been constantly learning and growing in this ever-evolving field.</p>
+                    <p>I specialize in building modern, efficient, and user-friendly websites and applications using the latest technologies. My approach combines technical expertise with creative problem-solving to deliver exceptional digital experiences.</p>
+                    <div class="personal-info">
+                        <div class="info-item">
+                            <span class="info-title">Name:-</span>
+                            <span class="info-value"> vivek kumar</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-title"> Email:-</span>
+                            <span class="info-value"> vivekkr123@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-title">Location:-</span>
+                            <span class="info-value"> Delhi</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-title">Availability:-</span>
+                            <span class="info-value"> Open to opportunities</span>
+                        </div>
+                    </div>
+                    <a href="#" class="download-resume">Download Resume <i class="fas fa-download"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>My Skills</h2>
+                <div class="section-line"></div>
+                <p>What I'm good at</p>
+            </div>
+            <div class="skills-content">
+                <div class="skills-categories">
+                    <div class="category-btn active" data-category="frontend">Frontend</div>
+                    <div class="category-btn" data-category="backend">Backend</div>
+                    <div class="category-btn" data-category="tools">Tools & Others</div>
+                </div>
+                <div class="skills-list active" id="frontend-skills">
+                    <div class="skill-item" data-percentage="90">
+                        <div class="skill-icon">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>HTML5</h3>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                            <div class="skill-percentage">90%</div>
+                        </div>
+                    </div>
+                    <div class="skill-item" data-percentage="85">
+                        <div class="skill-icon">
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>CSS3</h3>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                            <div class="skill-percentage">85%</div>
+                        </div>
+                    </div>
+                    <div class="skill-item" data-percentage="80">
+                        <div class="skill-icon">
+                            <i class="fab fa-js"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>JavaScript</h3>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                            <div class="skill-percentage">80%</div>
+                        </div>
+                    </div>
+                    <div class="skill-item" data-percentage="85">
+                        <div class="skill-icon">
+                            <i class="fab fa-react"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>React.js</h3>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                            <div class="skill-percentage">85%</div>
+                        </div>
+                    </div>
+                    <div class="skill-item" data-percentage="75">
+                        <div class="skill-icon">
+                            <i class="fab fa-vuejs"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>Vue.js</h3>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                            <div class="skill-percentage">75%</div>
+                        </div>
+                    </div>
+                    <div class="skill-item" data-percentage="70">
+                        <div class="skill-icon">
+                            <i class="fab fa-sass"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>Sass</h3>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                            <div class="skill-percentage">70%</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skills-list" id="backend-skills">
+                    <div class="skill-item" data-percentage="80">
+                        <div class="skill-icon">
+                            <i class="fab fa-node-js"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>Node.js</h3>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                            <div class="skill-percentage">80%</div>
+                        </div>
+                    </div>
+                    <div class="skill-item" data-percentage="75">
+                        <div class="skill-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>MongoDB</h3>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                            <div class="skill-percentage">75%</div>
+                        </div>
+                    </div>
+                    <div class="skill-item" data-percentage="70">
+                        <div class="skill-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>SQL</h3>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                            <div class="skill-percentage">70%</div>
+                        </div>
+                    </div>
+                    <div class="skill-item" data-percentage="65">
+                        <div class="skill-icon">
+                            <i class="fab fa-php"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>PHP</h3>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 65%"></div>
+                            </div>
+                            <div class="skill-percentage">65%</div>
+                        </div>
+                    </div>
+                    <div class="skill-item" data-percentage="60">
+                        <div class="skill-icon">
+                            <i class="fab fa-python"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>Python</h3>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 60%"></div>
+                            </div>
+                            <div class="skill-percentage">60%</div>
+                        </div>
+                    </div>
+                    <div class="skill-item" data-percentage="75">
+                        <div class="skill-icon">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>Express.js</h3>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                            <div class="skill-percentage">75%</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skills-list" id="tools-skills">
+                    <div class="skill-item" data-percentage="85">
+                        <div class="skill-icon">
+                            <i class="fab fa-git-alt"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>Git</h3>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                            <div class="skill-percentage">85%</div>
+                        </div>
+                    </div>
+                    <div class="skill-item" data-percentage="80">
+                        <div class="skill-icon">
+                            <i class="fab fa-docker"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>Docker</h3>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                            <div class="skill-percentage">80%</div>
+                        </div>
+                    </div>
+                    <div class="skill-item" data-percentage="75">
+                        <div class="skill-icon">
+                            <i class="fab fa-aws"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>AWS</h3>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                            <div class="skill-percentage">75%</div>
+                        </div>
+                    </div>
+                    <div class="skill-item" data-percentage="90">
+                        <div class="skill-icon">
+                            <i class="fab fa-figma"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>Figma</h3>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                            <div class="skill-percentage">90%</div>
+                        </div>
+                    </div>
+                    <div class="skill-item" data-percentage="70">
+                        <div class="skill-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>RESTful API</h3>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                            <div class="skill-percentage">70%</div>
+                        </div>
+                    </div>
+                    <div class="skill-item" data-percentage="65">
+                        <div class="skill-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="skill-info">
+                            <h3>Responsive Design</h3>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 65%"></div>
+                            </div>
+                            <div class="skill-percentage">65%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>My Projects</h2>
+                <div class="section-line"></div>
+                <p>Recent work I've done</p>
+            </div>
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+                <button class="filter-btn" data-filter="ui">UI/UX Design</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="https://vilmate.com/wp-content/uploads/2020/03/How-to-build-an-eCommerce-mobile-app-Must-have-e-commerce-application-features.jpg" alt="E-Commerce App">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-link"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">React</span>
+                            <span class="project-tag">Node.js</span>
+                            <span class="project-tag">MongoDB</span>
+                        </div>
+                        <h3 class="project-title">E-Commerce Application</h3>
+                        <p class="project-description">A fully responsive e-commerce platform with cart functionality, user authentication, and payment integration.</p>
+                        <a href="#" class="project-details">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="project-card" data-category="mobile">
+                    <div class="project-image">
+                        <img src="https://cdn.dribbble.com/users/1192538/screenshots/4460682/attachments/1012023/1.gif" alt="Fitness Tracker App">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-link"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">React Native</span>
+                            <span class="project-tag">Firebase</span>
+                            <span class="project-tag">Redux</span>
+                        </div>
+                        <h3 class="project-title">Fitness Tracker App</h3>
+                        <p class="project-description">A mobile application for tracking workouts, nutrition, and personal fitness goals with progress visualization.</p>
+                        <a href="#" class="project-details">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="project-card" data-category="ui">
+                    <div class="project-image">
+                        <img src="https://www.justinmind.com/wp-content/uploads/2018/12/6-best-practices-for-Dashboard-Design-Justinmind-header.png" alt="Dashboard UI Design">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-link"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Figma</span>
+                            <span class="project-tag">UI/UX</span>
+                            <span class="project-tag">Prototype</span>
+                        </div>
+                        <h3 class="project-title">Analytics Dashboard</h3>
+                        <p class="project-description">A comprehensive UI/UX design for a data analytics dashboard with interactive charts and user-friendly interface.</p>
+                        <a href="#" class="project-details">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="https://colorlib.com/wp/wp-content/uploads/sites/2/busicol-free-template-353x278.jpg" alt="Portfolio Website">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-link"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">HTML5</span>
+                            <span class="project-tag">CSS3</span>
+                            <span class="project-tag">JavaScript</span>
+                        </div>
+                        <h3 class="project-title">Portfolio Website</h3>
+                        <p class="project-description">A personal portfolio website showcasing skills, projects, and professional experience with a modern design.</p>
+                        <a href="#" class="project-details">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="project-card" data-category="mobile">
+                    <div class="project-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwLGXO5eqENtPWCzUh9mY6g_Zu0bxp4uraIQ&s" alt="Task Manager App">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-link"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Flutter</span>
+                            <span class="project-tag">Dart</span>
+                            <span class="project-tag">Firebase</span>
+                        </div>
+                        <h3 class="project-title">Task Manager App</h3>
+                        <p class="project-description">A cross-platform task management application with reminders, categories, and collaboration features.</p>
+                        <a href="#" class="project-details">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="project-card" data-category="ui">
+                    <div class="project-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCtNx_p_tj9gWebworRuYGh8RHlamCWRkPUA&s" alt="Banking App UI">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-link"></i></a>
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Adobe XD</span>
+                            <span class="project-tag">UI/UX</span>
+                            <span class="project-tag">Wireframe</span>
+                        </div>
+                        <h3 class="project-title">Banking App Interface</h3>
+                        <p class="project-description">UI/UX design for a mobile banking application focusing on user experience, security, and accessibility.</p>
+                        <a href="#" class="project-details">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="projects-cta">
+                <a href="#" class="view-all-btn">View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Experience & Education</h2>
+                <div class="section-line"></div>
+                <p>My professional journey</p>
+            </div>
+            <div class="timeline-container">
+                <div class="timeline-controls">
+                    <button class="timeline-tab active" data-tab="work">Work Experience</button>
+                    <button class="timeline-tab" data-tab="education">Education</button>
+                </div>
+                <div class="timeline-content active" id="work-timeline">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2025 - Present</div>
+                            <div class="timeline-content">
+                                <h3>Senior Frontend Developer</h3>
+                                <span class="company">TechCorp Inc.</span>
+                                <p>Leading the frontend development team, implementing modern JavaScript frameworks, and optimizing web performance. Collaborating with UX designers to deliver exceptional user experiences.</p>
+                                <ul class="responsibility-list">
+                                    <li>Developed and maintained multiple React-based web applications</li>
+                                    <li>Optimized web performance, reducing load time by 40%</li>
+                                    <li>Implemented CI/CD pipelines and automated testing</li>
+                                    <li>Mentored junior developers and conducted code reviews</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2024 - 2025</div>
+                            <div class="timeline-content">
+                                <h3>Full Stack Developer</h3>
+                                <span class="company">WebSolutions LLC</span>
+                                <p>Developed full-stack web applications for various clients using React, Node.js, and MongoDB. Collaborated with cross-functional teams to deliver projects on time and within budget.</p>
+                                <ul class="responsibility-list">
+                                    <li>Built RESTful APIs and integrated with frontend applications</li>
+                                    <li>Implemented authentication and authorization systems</li>
+                                    <li>Created responsive designs for mobile and desktop platforms</li>
+                                    <li>Participated in agile development cycles and sprint planning</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2024 - 2025</div>
+                            <div class="timeline-content">
+                                <h3>Junior Web Developer</h3>
+                                <span class="company">Digital Creations</span>
+                                <p>Started as a junior developer working on frontend development and gradually expanding into full-stack development. Learned and applied modern web development practices.</p>
+                                <ul class="responsibility-list">
+                                    <li>Developed and maintained client websites using HTML, CSS, and JavaScript</li>
+                                    <li>Assisted senior developers with complex programming tasks</li>
+                                    <li>Participated in code reviews and improved coding practices</li>
+                                    <li>Created and integrated web animations and interactive elements</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-content" id="education-timeline">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2023 - 2026</div>
+                            <div class="timeline-content">
+                                <h3>Master of Computer Science</h3>
+                                <span class="company">Stanford University</span>
+                                <p>Specialized in Software Engineering and Web Technologies with a focus on modern application development and user experience design.</p>
+                                <ul class="responsibility-list">
+                                    <li>GPA: 3.8/4.0</li>
+                                    <li>Advanced courses in Web Development, Machine Learning, and Database Systems</li>
+                                    <li>Thesis: "Optimizing User Experience in Progressive Web Applications"</li>
+                                    <li>President of the Web Development Club</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2021 - 2023</div>
+                            <div class="timeline-content">
+                                <h3>Bachelor of Science in Computer Science</h3>
+                                <span class="company">University of California, Berkeley</span>
+                                <p>Comprehensive education in computer science fundamentals, algorithm design, and software development with a minor in Digital Media.</p>
+                                <ul class="responsibility-list">
+                                    <li>GPA: 3.7/4.0</li>
+                                    <li>Coursework in Data Structures, Algorithms, and Object-Oriented Programming</li>
+                                    <li>Completed multiple programming projects and hackathons</li>
+                                    <li>Received the Outstanding Student in Computer Science award</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2020 - 2021</div>
+                            <div class="timeline-content">
+                                <h3>Additional Certifications</h3>
+                                <span class="company">Various Institutions</span>
+                                <p>Continued professional development through specialized certifications and courses.</p>
+                                <ul class="responsibility-list">
+                                    <li>AWS Certified Developer Associate</li>
+                                    <li>Google Cloud Professional Developer</li>
+                                    <li>Certified Scrum Master</li>
+                                    <li>Advanced React and Redux Course (Udemy)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Testimonials</h2>
+                <div class="section-line"></div>
+                <p>What people say about me</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonials-wrapper">
+                    <div class="testimonial-item active">
+                        <div class="testimonial-content">
+                            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                            <p>Jane is an exceptional developer who consistently delivers high-quality work. Her attention to detail and problem-solving skills made our project successful. I would definitely hire her again for future projects.</p>
+                            <div class="testimonial-author">
+                                <img src="https://thumbs.dreamstime.com/b/taylor-john-smith-los-angeles-ca-june-premiere-hbo-series-sharp-objects-cinerama-dome-166717567.jpg" alt="John Smith">
+                                <div class="author-info">
+                                    <h4>John Smith</h4>
+                                    <p>CEO, TechCorp Inc.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item">
+                        <div class="testimonial-content">
+                            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                            <p>Working with Jane was a pleasure. She understood our requirements perfectly and delivered a website that exceeded our expectations. Her technical expertise and communication skills are outstanding.</p>
+                            <div class="testimonial-author">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFUDWHb97FsiUNGCQ_5zOUeyHNNpoZhsJ5sg&s" alt="Emily Johnson">
+                                <div class="author-info">
+                                    <h4>Emily Johnson</h4>
+                                    <p>Marketing Director, Brand Solutions</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item">
+                        <div class="testimonial-content">
+                            <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                            <p>Jane's technical skills and creativity are impressive. She tackled complex challenges with ease and delivered innovative solutions. Her work significantly improved our user engagement and conversion rates.</p>
+                            <div class="testimonial-author">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNrbTMux940kselK1lAPS2vmg8p77RqyDfPQ&s" alt="Michael Brown">
+                                <div class="author-info">
+                                    <h4>Michael Brown</h4>
+                                    <p>CTO, Digital Innovators</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-controls">
+                    <div class="testimonial-dots">
+                        <span class="dot active" data-slide="0"></span>
+                        <span class="dot" data-slide="1"></span>
+                        <span class="dot" data-slide="2"></span>
+                    </div>
+                    <div class="testimonial-arrows">
+                        <button class="arrow prev-arrow"><i class="fas fa-chevron-left"></i></button>
+                        <button class="arrow next-arrow"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <div class="section-line"></div>
+                <p>Let's work together</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p>Feel free to reach out to me for any questions, collaboration opportunities, or just to say hello!</p>
+                    <div class="info-items">
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>hello@janedoe.com</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+1 (123) 456-7890</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>San Francisco, California</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links-large">
+                        <a href="#" class="social-link" title="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">vivek<span class="highlight">kumar</span></span>
+                </div>
+                <p class="footer-text">Living, learning, & creating amazing digital experiences.</p>
+                <div class="footer-social">
+                    <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Sharma jii. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <div class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="3d.js"></script>
+</body>
+</html>
